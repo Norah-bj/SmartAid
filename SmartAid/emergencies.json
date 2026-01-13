@@ -1,0 +1,143 @@
+[
+  {
+    "id": "medical-001",
+    "title": "Medical Emergency",
+    "icon": "cross.case.fill",
+    "category": "medical",
+    "description": "Immediate medical assistance required",
+    "steps": [
+      "Check if the person is conscious and breathing",
+      "Call emergency services immediately (112)",
+      "Do not move the person unless there is immediate danger",
+      "If trained, perform CPR if needed",
+      "Keep the person warm and comfortable",
+      "Monitor vital signs until help arrives",
+      "Provide information about allergies or medications to paramedics"
+    ],
+    "warnings": [
+      "Do NOT give food or water to an unconscious person",
+      "Do NOT move someone with a suspected spinal injury",
+      "Do NOT remove objects embedded in wounds",
+      "Do NOT apply ice directly to skin"
+    ]
+  },
+  {
+    "id": "fire-001",
+    "title": "Fire Emergency",
+    "icon": "flame.fill",
+    "category": "fire",
+    "description": "Fire outbreak requiring immediate action",
+    "steps": [
+      "Alert everyone in the building immediately",
+      "Call fire department (112)",
+      "If fire is small, use fire extinguisher (P.A.S.S method)",
+      "Evacuate the building using nearest safe exit",
+      "Stay low to avoid smoke inhalation",
+      "Close doors behind you to slow fire spread",
+      "Meet at designated assembly point",
+      "Do not re-enter the building"
+    ],
+    "warnings": [
+      "Do NOT use water on electrical or oil fires",
+      "Do NOT use elevators during evacuation",
+      "Do NOT go back for belongings",
+      "Do NOT open hot doors",
+      "Do NOT break windows unless necessary for escape"
+    ]
+  },
+  {
+    "id": "police-001",
+    "title": "Police Emergency",
+    "icon": "shield.fill",
+    "category": "police",
+    "description": "Crime or security threat requiring police assistance",
+    "steps": [
+      "Ensure your immediate safety first",
+      "Call police emergency line (112)",
+      "Provide your exact location",
+      "Describe the situation clearly and calmly",
+      "Follow dispatcher instructions",
+      "Stay on the line until told to hang up",
+      "Note descriptions of suspects or vehicles if safe",
+      "Wait for police in a safe location"
+    ],
+    "warnings": [
+      "Do NOT confront criminals or suspects",
+      "Do NOT touch evidence at crime scene",
+      "Do NOT chase fleeing suspects",
+      "Do NOT put yourself in danger"
+    ]
+  },
+  {
+    "id": "accident-001",
+    "title": "Traffic Accident",
+    "icon": "car.fill",
+    "category": "accident",
+    "description": "Vehicle accident requiring emergency response",
+    "steps": [
+      "Stop and turn on hazard lights",
+      "Check for injuries to all involved",
+      "Call emergency services (112)",
+      "Move to safety if vehicle is in traffic",
+      "Set up warning triangles if safe to do so",
+      "Exchange information with other drivers",
+      "Take photos of damage and scene",
+      "Do not admit fault or sign documents",
+      "Wait for police if there are injuries"
+    ],
+    "warnings": [
+      "Do NOT leave the scene of an accident",
+      "Do NOT move injured persons unless in immediate danger",
+      "Do NOT argue with other drivers",
+      "Do NOT accept cash settlements without documentation"
+    ]
+  },
+  {
+    "id": "natural-001",
+    "title": "Natural Disaster",
+    "icon": "cloud.bolt.fill",
+    "category": "naturalDisaster",
+    "description": "Earthquake, flood, or severe weather emergency",
+    "steps": [
+      "Stay calm and assess immediate dangers",
+      "Seek shelter in designated safe area",
+      "If earthquake: Drop, Cover, and Hold On",
+      "If flood: Move to higher ground immediately",
+      "Stay away from windows and heavy objects",
+      "Listen to emergency broadcasts",
+      "Follow evacuation orders immediately",
+      "Take emergency kit if time permits",
+      "Check on neighbors if safe to do so"
+    ],
+    "warnings": [
+      "Do NOT use elevators during earthquakes",
+      "Do NOT drive through flooded areas",
+      "Do NOT go outside during severe storms",
+      "Do NOT ignore evacuation orders",
+      "Do NOT use candles if gas leak suspected"
+    ]
+  },
+  {
+    "id": "other-001",
+    "title": "General Emergency",
+    "icon": "exclamationmark.triangle.fill",
+    "category": "other",
+    "description": "Other emergency situations requiring assistance",
+    "steps": [
+      "Assess the situation calmly",
+      "Ensure your personal safety first",
+      "Call appropriate emergency number (112)",
+      "Provide clear location information",
+      "Describe the emergency clearly",
+      "Follow dispatcher instructions",
+      "Stay on the line until help arrives",
+      "Provide first aid if trained and safe"
+    ],
+    "warnings": [
+      "Do NOT put yourself in danger",
+      "Do NOT provide medical care beyond your training",
+      "Do NOT leave vulnerable people alone",
+      "Do NOT spread unverified information"
+    ]
+  }
+]
